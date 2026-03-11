@@ -1,0 +1,148 @@
+/* الأنماط الأساسية */
+body {
+    margin: 0;
+    font-family: Tahoma;
+    background: #eef3f8;
+}
+
+/* الهيدر */
+header {
+    background: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header img {
+    width: 80px;
+    height: 80px;
+    border-radius: 15px;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+/* القائمة */
+nav {
+    background: #1e40af;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+/* الصورة الرئيسية */
+.hero {
+    background: url("../img/photo-1548199973-03cce0bbc87b.jpeg");
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+/* المحتوى */
+.container {
+    width: 90%;
+    margin: auto;
+    margin-top: 40px;
+}
+
+.box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* معرض الصور */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* الغرف */
+.rooms {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.room {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.room img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* نموذج التواصل */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+input, textarea {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e40af;
+}
+
+/* الفوتر */
+footer {
+    background: #111827;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Responsive - الجوال */
+@media (max-width: 800px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+    
+    .rooms {
+        grid-template-columns: 1fr;
+    }
+}
+
